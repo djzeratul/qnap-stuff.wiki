@@ -11,4 +11,4 @@ You can use:
 
 Or, simply use the QTS GUI to do the same thing using the checkbox.
 
-![HTTP Server](https://i.imgur.com/G3DubPe.png)
+![HTTP Server](https://github.com/djzeratul/qnap-stuff/blob/master/images/http-server.png)
