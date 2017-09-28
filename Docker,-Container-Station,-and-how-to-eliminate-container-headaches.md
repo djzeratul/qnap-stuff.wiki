@@ -2,6 +2,9 @@ QTS is able to manage Docker containers using their proprietary software client 
 
 On paper, QNAP describes the Container Station as follows: "[It] exclusively integrates LXC and Docker® lightweight virtualization technologies, allowing you to operate multiple isolated Linux® systems on a QNAP NAS as well as download apps from the built-in Docker® Hub Registry". However the setup tool leaves much to be desired in terms of flexibility and usability.
 
+### Images and Helpful Links
+Any Docker image that is in the Docker Hub can be set up on the QNAP, there are tons of openly contributed images and you can spin your own by using a base image and modifying it to your needs. Tons of tutorials on this are already on the internet, so I don;t want to reinvent the wheel too much. Here are a few helpful links to get you started.
+
 ### Using Container Station GUI
 Container Station GUI is the easiest way to set up Docker containers. However it doesnt provide the flexibility and repeatability of spinning up containers from the command line. I suggest the command line method, but I want to cover both. If you want to jump to the command line section, [click here](https://github.com/djzeratul/qnap-stuff/wiki/Docker,-Container-Station,-and-how-to-eliminate-container-headaches#command-line-usage-of-docker) to go there now.
 
