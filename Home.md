@@ -2,7 +2,7 @@
 
 I'm going to do a brain dump on stuff I've encountered when customizing the QNAP in the hopes that it helps others. This wiki will accompany some scripts I've written in this github repo.
 
-1. Docker, Container Station, and how to eliminate container headaches
+1. [Docker, Container Station, and how to eliminate container headaches](https://github.com/djzeratul/qnap-stuff/wiki/Docker,-Container-Station,-and-how-to-eliminate-container-headaches)
 2. [QNAP's implementation of Apache, and how to set up basic things like docroots, subdomains, and reverse proxy](https://github.com/djzeratul/qnap-stuff/wiki/QNAP's-implementation-of-Apache)
 3. QPKGs vs Dockerized web apps, which ones I use, and why
 4. Virtual Network Switch, how it works with virtualization station, how it works with containers, typical setups
