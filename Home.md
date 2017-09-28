@@ -11,3 +11,4 @@ I'm going to do a brain dump on stuff I've encountered when customizing the QNAP
 7. Permissions and SSH
 8. Cronjobs and other base linux customizations
 9. Storage Pools, ZFS, RAID levels, rebuild and data scrubbing performance upgrades and other RAID related topics
+10. Backups of a backup? Backing up your NAS to the cloud for easy offsite backup.
